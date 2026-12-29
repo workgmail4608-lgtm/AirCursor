@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AirCursor</string>
+    <string name="accessibility_service_label">AirCursor System Controller</string>
+    <string name="accessibility_service_description">Allows hand gestures detected by the front camera to move a floating cursor, tap, swipe, and trigger system actions across all apps.</string>
+</resources>
